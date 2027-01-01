@@ -1,5 +1,7 @@
 # Mobile Surfaces
 
+> **Retired, December 2026.** No longer maintained, and the last starter template does not build. For widgets and Live Activities in Expo, use [expo-widgets](https://docs.expo.dev/versions/latest/sdk/widgets/).
+
 The wire format for iOS Live Activities, widgets, and controls. Bridge-agnostic, push-included, with every silent-failure mode enforced as a CI invariant.
 
 [![CI](https://github.com/glendonC/mobile-surfaces/actions/workflows/ci.yml/badge.svg)](https://github.com/glendonC/mobile-surfaces/actions/workflows/ci.yml)
